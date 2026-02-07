@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NULLA Bot</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family: Arial, sans-serif;
+}
+
+body{
+background:#0d0d0d;
+color:white;
+overflow-x:hidden;
+}
+
+/* Animated background */
+.bg{
+position:fixed;
+width:100%;
+height:100%;
+z-index:-1;
+background: radial-gradient(circle at 20% 30%, #ff7a00 0%, transparent 40%),
+radial-gradient(circle at 80% 70%, #ff0000 0%, transparent 40%);
+animation: moveBg 10s infinite alternate;
+}
+
+@keyframes moveBg{
+0%{filter:blur(40px);}
+100%{filter:blur(70px);}
+}
+
+/* Navbar */
+.nav{
+width:100%;
+padding:20px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:rgba(0,0,0,0.5);
+backdrop-filter:blur(10px);
+position:sticky;
+top:0;
+}
+
+.logo{
+font-size:24px;
+font-weight:bold;
+color:#ff7a00;
+}
+
+/* Hero */
+.hero{
+text-align:center;
+padding:80px 20px;
+}
+
+.hero h1{
+font-size:40px;
+margin-bottom:20px;
+}
+
+.hero p{
+font-size:18px;
+opacity:0.8;
+margin-bottom:30px;
+}
+
+/* Buttons */
+.btn{
+padding:14px 30px;
+margin:10px;
+border:none;
+border-radius:10px;
+font-size:16px;
+cursor:pointer;
+transition:0.3s;
+}
+
+.invite{
+background:#ff7a00;
+color:white;
+}
+
+.support{
+background:#222;
+color:white;
+}
+
+.btn:hover{
+transform:scale(1.05);
+}
+
+/* Features */
+.features{
+padding:60px 20px;
+text-align:center;
+}
+
+.features h2{
+margin-bottom:40px;
+font-size:30px;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+max-width:1000px;
+margin:auto;
+}
+
+.card{
+background:#111;
+padding:20px;
+border-radius:15px;
+box-shadow:0 0 20px rgba(0,0,0,0.5);
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-5px);
+}
+
+.card h3{
+color:#ff7a00;
+margin-bottom:10px;
+}
+
+/* Status */
+.status{
+padding:50px 20px;
+text-align:center;
+}
+
+.status-box{
+background:#111;
+display:inline-block;
+padding:20px 40px;
+border-radius:15px;
+}
+
+/* Footer */
+.footer{
+margin-top:60px;
+padding:20px;
+text-align:center;
+background:#000;
+opacity:0.7;
+}
+
+/* Responsive */
+@media(max-width:600px){
+.hero h1{
+font-size:28px;
+}
+}
+</style>
+</head>
+<body>
+
+<div class="bg"></div>
+
+<!-- Navbar -->
+<div class="nav">
+<div class="logo">🔥 NULLA</div>
+</div>
+
+<!-- Hero -->
+<section class="hero">
+<h1>NULLA Discord Bot</h1>
+<p>Powerful • Modern • Multi-Function Bot for your server</p>
+
+<button class="btn invite"
+onclick="window.open('https://discord.com/oauth2/authorize?client_id=1467823502080872602&permissions=8&scope=bot%20applications.commands')">
+Click to Invite
+</button>
+
+<button class="btn support"
+onclick="window.open('https://discord.gg/')">
+Support Server
+</button>
+</section>
+
+<!-- Features -->
+<section class="features">
+<h2>Bot Features</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>Level System</h3>
+<p>Auto level up with message activity and rewards.</p>
+</div>
+
+<div class="card">
+<h3>Auto Role</h3>
+<p>Automatically give roles based on level.</p>
+</div>
+
+<div class="card">
+<h3>Anti Spam</h3>
+<p>Protect your server from spam and flood.</p>
+</div>
+
+<div class="card">
+<h3>Welcome & Goodbye</h3>
+<p>Auto welcome messages with images.</p>
+</div>
+
+<div class="card">
+<h3>Slash Commands</h3>
+<p>Modern Discord slash command support.</p>
+</div>
+
+<div class="card">
+<h3>Owner Control</h3>
+<p>Full admin & owner management system.</p>
+</div>
+
+</div>
+</section>
+
+<!-- Status -->
+<section class="status">
+<h2>Bot Status</h2>
+<div class="status-box">
+<p>🟢 Online 24/7</p>
+<p>⚡ Fast Response</p>
+<p>🔒 Secure System</p>
+</div>
+</section>
+
+<!-- Footer -->
+<div class="footer">
+<p>© 2026 NULLA Bot | Developed by Owner</p>
+</div>
+
+</body>
+  </html>
